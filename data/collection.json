@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-08T10:59:46.991Z",
-  "attemptedAt": "2026-12-08T10:59:35.216Z",
+  "collectedAt": "2026-12-09T11:38:32.031Z",
+  "attemptedAt": "2026-12-09T11:38:20.739Z",
   "projects": {
     "langgraph": {
       "repo": "langchain-ai/langgraph",
@@ -429,6 +429,11 @@
           "date": "2026-12-08",
           "observedAt": "2026-12-08T10:59:35.623Z",
           "stars": 45990
+        },
+        {
+          "date": "2026-12-09",
+          "observedAt": "2026-12-09T11:38:21.218Z",
+          "stars": 46043
         }
       ],
       "history": [
@@ -811,14 +816,14 @@
         },
         {
           "week": 1789257600,
-          "total": 450,
+          "total": 449,
           "days": [
             61,
             68,
             64,
             66,
             70,
-            52,
+            51,
             69
           ]
         },
@@ -889,22 +894,22 @@
         },
         {
           "week": 1792886400,
-          "total": 421,
+          "total": 422,
           "days": [
             56,
             65,
             71,
             50,
             68,
-            62,
+            63,
             49
           ]
         },
         {
           "week": 1793491200,
-          "total": 415,
+          "total": 414,
           "days": [
-            61,
+            60,
             64,
             70,
             57,
@@ -915,25 +920,25 @@
         },
         {
           "week": 1794096000,
-          "total": 357,
+          "total": 356,
           "days": [
             43,
             49,
             56,
             57,
-            52,
+            51,
             57,
             43
           ]
         },
         {
           "week": 1794700800,
-          "total": 296,
+          "total": 295,
           "days": [
             39,
             48,
             48,
-            50,
+            49,
             35,
             47,
             29
@@ -967,12 +972,12 @@
         },
         {
           "week": 1796515200,
-          "total": 107,
+          "total": 166,
           "days": [
             46,
             50,
+            59,
             11,
-            0,
             0,
             0,
             0
@@ -980,15 +985,15 @@
         }
       ],
       "repoId": 676672661,
-      "stars": 45990,
-      "forks": 7979,
+      "stars": 46043,
+      "forks": 7992,
       "language": "Python",
       "license": "MIT",
       "archived": false,
       "url": "https://github.com/langchain-ai/langgraph",
       "website": "https://docs.langchain.com/oss/python/langgraph/",
-      "collectedAt": "2026-12-08T10:59:35.623Z",
-      "historyCollectedAt": "2026-12-08T10:59:35.865Z"
+      "collectedAt": "2026-12-09T11:38:21.218Z",
+      "historyCollectedAt": "2026-12-09T11:38:21.431Z"
     },
     "dify": {
       "repo": "langgenius/dify",
@@ -1417,6 +1422,11 @@
           "date": "2026-12-08",
           "observedAt": "2026-12-08T10:59:36.578Z",
           "stars": 162632
+        },
+        {
+          "date": "2026-12-09",
+          "observedAt": "2026-12-09T11:38:22.019Z",
+          "stars": 162724
         }
       ],
       "history": [
@@ -1630,7 +1640,7 @@
         },
         {
           "week": 1781395200,
-          "total": 953,
+          "total": 952,
           "days": [
             150,
             150,
@@ -1638,7 +1648,7 @@
             121,
             129,
             97,
-            131
+            130
           ]
         },
         {
@@ -1695,14 +1705,14 @@
         },
         {
           "week": 1784419200,
-          "total": 1031,
+          "total": 1030,
           "days": [
             133,
             156,
             160,
             167,
             176,
-            131,
+            130,
             108
           ]
         },
@@ -1773,7 +1783,7 @@
         },
         {
           "week": 1788048000,
-          "total": 739,
+          "total": 740,
           "days": [
             96,
             118,
@@ -1781,14 +1791,14 @@
             123,
             116,
             81,
-            90
+            91
           ]
         },
         {
           "week": 1788652800,
-          "total": 1038,
+          "total": 1039,
           "days": [
-            122,
+            123,
             243,
             218,
             160,
@@ -1812,13 +1822,13 @@
         },
         {
           "week": 1789862400,
-          "total": 806,
+          "total": 807,
           "days": [
             166,
             140,
             116,
             118,
-            113,
+            114,
             89,
             64
           ]
@@ -1864,10 +1874,10 @@
         },
         {
           "week": 1792281600,
-          "total": 806,
+          "total": 805,
           "days": [
             112,
-            145,
+            144,
             129,
             119,
             112,
@@ -1903,10 +1913,10 @@
         },
         {
           "week": 1794096000,
-          "total": 627,
+          "total": 626,
           "days": [
             92,
-            90,
+            89,
             136,
             93,
             84,
@@ -1929,15 +1939,15 @@
         },
         {
           "week": 1795305600,
-          "total": 505,
+          "total": 503,
           "days": [
             77,
             98,
             75,
             69,
             65,
-            61,
-            60
+            60,
+            59
           ]
         },
         {
@@ -1955,12 +1965,12 @@
         },
         {
           "week": 1796515200,
-          "total": 166,
+          "total": 262,
           "days": [
             73,
             76,
-            17,
-            0,
+            92,
+            21,
             0,
             0,
             0
@@ -1968,15 +1978,15 @@
         }
       ],
       "repoId": 626805178,
-      "stars": 162632,
-      "forks": 25708,
+      "stars": 162724,
+      "forks": 25726,
       "language": "Python",
       "license": "NOASSERTION",
       "archived": false,
       "url": "https://github.com/langgenius/dify",
       "website": "https://dify.ai",
-      "collectedAt": "2026-12-08T10:59:36.578Z",
-      "historyCollectedAt": "2026-12-08T10:59:36.823Z"
+      "collectedAt": "2026-12-09T11:38:22.019Z",
+      "historyCollectedAt": "2026-12-09T11:38:22.257Z"
     },
     "n8n": {
       "repo": "n8n-io/n8n",
@@ -2405,6 +2415,11 @@
           "date": "2026-12-08",
           "observedAt": "2026-12-08T10:59:37.282Z",
           "stars": 213460
+        },
+        {
+          "date": "2026-12-09",
+          "observedAt": "2026-12-09T11:38:22.814Z",
+          "stars": 213616
         }
       ],
       "history": [
@@ -2618,15 +2633,15 @@
         },
         {
           "week": 1781395200,
-          "total": 1053,
+          "total": 1051,
           "days": [
             147,
             158,
-            175,
+            174,
             135,
             134,
             155,
-            149
+            148
           ]
         },
         {
@@ -2722,11 +2737,11 @@
         },
         {
           "week": 1786233600,
-          "total": 1024,
+          "total": 1025,
           "days": [
             164,
             158,
-            143,
+            144,
             129,
             156,
             129,
@@ -2826,10 +2841,10 @@
         },
         {
           "week": 1791072000,
-          "total": 688,
+          "total": 687,
           "days": [
             89,
-            71,
+            70,
             86,
             90,
             130,
@@ -2871,8 +2886,8 @@
             124,
             158,
             152,
-            135,
-            104,
+            134,
+            105,
             76
           ]
         },
@@ -2904,13 +2919,13 @@
         },
         {
           "week": 1794700800,
-          "total": 1281,
+          "total": 1280,
           "days": [
             97,
             121,
             104,
             538,
-            194,
+            193,
             111,
             116
           ]
@@ -2943,12 +2958,12 @@
         },
         {
           "week": 1796515200,
-          "total": 287,
+          "total": 455,
           "days": [
             142,
-            127,
-            18,
-            0,
+            126,
+            155,
+            32,
             0,
             0,
             0
@@ -2956,15 +2971,15 @@
         }
       ],
       "repoId": 193215554,
-      "stars": 213460,
-      "forks": 61779,
+      "stars": 213616,
+      "forks": 61788,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "archived": false,
       "url": "https://github.com/n8n-io/n8n",
       "website": "https://n8n.io",
-      "collectedAt": "2026-12-08T10:59:37.282Z",
-      "historyCollectedAt": "2026-12-08T10:59:37.683Z"
+      "collectedAt": "2026-12-09T11:38:22.814Z",
+      "historyCollectedAt": "2026-12-09T11:38:23.030Z"
     },
     "codex": {
       "repo": "openai/codex",
@@ -3393,6 +3408,11 @@
           "date": "2026-12-08",
           "observedAt": "2026-12-08T10:59:38.391Z",
           "stars": 137613
+        },
+        {
+          "date": "2026-12-09",
+          "observedAt": "2026-12-09T11:38:23.594Z",
+          "stars": 137734
         }
       ],
       "history": [
@@ -3619,11 +3639,11 @@
         },
         {
           "week": 1782000000,
-          "total": 1772,
+          "total": 1771,
           "days": [
             226,
             282,
-            362,
+            361,
             285,
             295,
             188,
@@ -3632,13 +3652,13 @@
         },
         {
           "week": 1782604800,
-          "total": 1460,
+          "total": 1461,
           "days": [
             180,
             241,
             239,
             226,
-            231,
+            232,
             196,
             147
           ]
@@ -3671,11 +3691,11 @@
         },
         {
           "week": 1784419200,
-          "total": 2041,
+          "total": 2039,
           "days": [
             328,
             362,
-            357,
+            355,
             284,
             288,
             214,
@@ -3723,14 +3743,14 @@
         },
         {
           "week": 1786838400,
-          "total": 7892,
+          "total": 7891,
           "days": [
             202,
             211,
             203,
             223,
             2409,
-            2387,
+            2386,
             2257
           ]
         },
@@ -3749,11 +3769,11 @@
         },
         {
           "week": 1788048000,
-          "total": 1977,
+          "total": 1978,
           "days": [
             341,
             332,
-            260,
+            261,
             273,
             310,
             250,
@@ -3762,13 +3782,13 @@
         },
         {
           "week": 1788652800,
-          "total": 1890,
+          "total": 1889,
           "days": [
             226,
             295,
             307,
             307,
-            255,
+            254,
             293,
             207
           ]
@@ -3788,9 +3808,9 @@
         },
         {
           "week": 1789862400,
-          "total": 1345,
+          "total": 1346,
           "days": [
-            235,
+            236,
             240,
             243,
             187,
@@ -3801,12 +3821,12 @@
         },
         {
           "week": 1790467200,
-          "total": 1231,
+          "total": 1229,
           "days": [
             193,
             199,
-            276,
-            183,
+            275,
+            182,
             123,
             135,
             122
@@ -3892,13 +3912,13 @@
         },
         {
           "week": 1794700800,
-          "total": 874,
+          "total": 873,
           "days": [
             143,
             151,
             153,
             121,
-            125,
+            124,
             95,
             86
           ]
@@ -3921,22 +3941,22 @@
           "total": 841,
           "days": [
             120,
-            130,
+            129,
             132,
             145,
             130,
             95,
-            89
+            90
           ]
         },
         {
           "week": 1796515200,
-          "total": 231,
+          "total": 359,
           "days": [
             97,
             113,
-            21,
-            0,
+            126,
+            23,
             0,
             0,
             0
@@ -3944,14 +3964,14 @@
         }
       ],
       "repoId": 965415649,
-      "stars": 137613,
-      "forks": 21778,
+      "stars": 137734,
+      "forks": 21799,
       "language": "Rust",
       "license": "Apache-2.0",
       "archived": false,
       "url": "https://github.com/openai/codex",
-      "collectedAt": "2026-12-08T10:59:38.391Z",
-      "historyCollectedAt": "2026-12-08T10:59:38.615Z"
+      "collectedAt": "2026-12-09T11:38:23.594Z",
+      "historyCollectedAt": "2026-12-09T11:38:23.826Z"
     },
     "openhands": {
       "repo": "OpenHands/OpenHands",
@@ -4380,6 +4400,11 @@
           "date": "2026-12-08",
           "observedAt": "2026-12-08T10:59:39.336Z",
           "stars": 95133
+        },
+        {
+          "date": "2026-12-09",
+          "observedAt": "2026-12-09T11:38:24.472Z",
+          "stars": 95203
         }
       ],
       "history": [
@@ -4658,14 +4683,14 @@
         },
         {
           "week": 1784419200,
-          "total": 886,
+          "total": 887,
           "days": [
             109,
             128,
             175,
             144,
             132,
-            113,
+            114,
             85
           ]
         },
@@ -4840,13 +4865,13 @@
         },
         {
           "week": 1792886400,
-          "total": 660,
+          "total": 659,
           "days": [
             101,
             99,
             102,
             97,
-            93,
+            92,
             87,
             81
           ]
@@ -4866,7 +4891,7 @@
         },
         {
           "week": 1794096000,
-          "total": 617,
+          "total": 616,
           "days": [
             94,
             87,
@@ -4874,7 +4899,7 @@
             116,
             94,
             73,
-            52
+            51
           ]
         },
         {
@@ -4892,12 +4917,12 @@
         },
         {
           "week": 1795305600,
-          "total": 583,
+          "total": 582,
           "days": [
             138,
             86,
             91,
-            79,
+            78,
             75,
             56,
             58
@@ -4918,12 +4943,12 @@
         },
         {
           "week": 1796515200,
-          "total": 178,
+          "total": 248,
           "days": [
             76,
             88,
-            14,
-            0,
+            72,
+            12,
             0,
             0,
             0
@@ -4931,15 +4956,15 @@
         }
       ],
       "repoId": 771302083,
-      "stars": 95133,
-      "forks": 12774,
+      "stars": 95203,
+      "forks": 12784,
       "language": "TypeScript",
       "license": "MIT",
       "archived": false,
       "url": "https://github.com/OpenHands/OpenHands",
       "website": "https://openhands.dev",
-      "collectedAt": "2026-12-08T10:59:39.336Z",
-      "historyCollectedAt": "2026-12-08T10:59:39.508Z"
+      "collectedAt": "2026-12-09T11:38:24.472Z",
+      "historyCollectedAt": "2026-12-09T11:38:24.727Z"
     },
     "ragflow": {
       "repo": "infiniflow/ragflow",
@@ -5368,6 +5393,11 @@
           "date": "2026-12-08",
           "observedAt": "2026-12-08T10:59:40.091Z",
           "stars": 95303
+        },
+        {
+          "date": "2026-12-09",
+          "observedAt": "2026-12-09T11:38:25.266Z",
+          "stars": 95354
         }
       ],
       "history": [
@@ -5685,12 +5715,12 @@
         },
         {
           "week": 1786233600,
-          "total": 1501,
+          "total": 1500,
           "days": [
             56,
             70,
             105,
-            370,
+            369,
             468,
             326,
             106
@@ -5880,7 +5910,7 @@
         },
         {
           "week": 1795305600,
-          "total": 392,
+          "total": 391,
           "days": [
             53,
             55,
@@ -5888,7 +5918,7 @@
             73,
             68,
             43,
-            43
+            42
           ]
         },
         {
@@ -5906,12 +5936,12 @@
         },
         {
           "week": 1796515200,
-          "total": 102,
+          "total": 155,
           "days": [
+            45,
             46,
-            46,
-            10,
-            0,
+            55,
+            9,
             0,
             0,
             0
@@ -5919,15 +5949,15 @@
         }
       ],
       "repoId": 730534580,
-      "stars": 95303,
-      "forks": 11550,
+      "stars": 95354,
+      "forks": 11571,
       "language": "Go",
       "license": "Apache-2.0",
       "archived": false,
       "url": "https://github.com/infiniflow/ragflow",
       "website": "https://ragflow.io",
-      "collectedAt": "2026-12-08T10:59:40.091Z",
-      "historyCollectedAt": "2026-12-08T10:59:40.329Z"
+      "collectedAt": "2026-12-09T11:38:25.266Z",
+      "historyCollectedAt": "2026-12-09T11:38:25.543Z"
     },
     "mem0": {
       "repo": "mem0ai/mem0",
@@ -6356,6 +6386,11 @@
           "date": "2026-12-08",
           "observedAt": "2026-12-08T10:59:41.056Z",
           "stars": 70207
+        },
+        {
+          "date": "2026-12-09",
+          "observedAt": "2026-12-09T11:38:26.117Z",
+          "stars": 70257
         }
       ],
       "history": [
@@ -6673,14 +6708,14 @@
         },
         {
           "week": 1786233600,
-          "total": 535,
+          "total": 536,
           "days": [
             64,
             79,
             98,
             85,
             69,
-            81,
+            82,
             59
           ]
         },
@@ -6894,12 +6929,12 @@
         },
         {
           "week": 1796515200,
-          "total": 115,
+          "total": 165,
           "days": [
             49,
             54,
-            12,
-            0,
+            49,
+            13,
             0,
             0,
             0
@@ -6907,15 +6942,15 @@
         }
       ],
       "repoId": 656099147,
-      "stars": 70207,
-      "forks": 8388,
+      "stars": 70257,
+      "forks": 8390,
       "language": "Python",
       "license": "Apache-2.0",
       "archived": false,
       "url": "https://github.com/mem0ai/mem0",
       "website": "https://mem0.ai",
-      "collectedAt": "2026-12-08T10:59:41.056Z",
-      "historyCollectedAt": "2026-12-08T10:59:41.294Z"
+      "collectedAt": "2026-12-09T11:38:26.117Z",
+      "historyCollectedAt": "2026-12-09T11:38:26.331Z"
     },
     "ollama": {
       "repo": "ollama/ollama",
@@ -7344,6 +7379,11 @@
           "date": "2026-12-08",
           "observedAt": "2026-12-08T10:59:41.856Z",
           "stars": 189574
+        },
+        {
+          "date": "2026-12-09",
+          "observedAt": "2026-12-09T11:38:26.776Z",
+          "stars": 189701
         }
       ],
       "history": [
@@ -7531,7 +7571,7 @@
         },
         {
           "week": 1780185600,
-          "total": 828,
+          "total": 827,
           "days": [
             107,
             126,
@@ -7539,7 +7579,7 @@
             141,
             120,
             98,
-            131
+            130
           ]
         },
         {
@@ -7583,9 +7623,9 @@
         },
         {
           "week": 1782604800,
-          "total": 582,
+          "total": 581,
           "days": [
-            91,
+            90,
             83,
             80,
             77,
@@ -7596,10 +7636,10 @@
         },
         {
           "week": 1783209600,
-          "total": 545,
+          "total": 544,
           "days": [
             89,
-            74,
+            73,
             85,
             96,
             76,
@@ -7622,14 +7662,14 @@
         },
         {
           "week": 1784419200,
-          "total": 561,
+          "total": 562,
           "days": [
             80,
             79,
             77,
             85,
             90,
-            71,
+            72,
             79
           ]
         },
@@ -7674,9 +7714,9 @@
         },
         {
           "week": 1786838400,
-          "total": 693,
+          "total": 692,
           "days": [
-            132,
+            131,
             111,
             97,
             94,
@@ -7700,11 +7740,11 @@
         },
         {
           "week": 1788048000,
-          "total": 558,
+          "total": 557,
           "days": [
             64,
             67,
-            85,
+            84,
             90,
             89,
             80,
@@ -7713,11 +7753,11 @@
         },
         {
           "week": 1788652800,
-          "total": 571,
+          "total": 570,
           "days": [
             88,
             109,
-            60,
+            59,
             72,
             95,
             87,
@@ -7804,23 +7844,23 @@
         },
         {
           "week": 1792886400,
-          "total": 963,
+          "total": 964,
           "days": [
             155,
             156,
             145,
             118,
             144,
-            121,
+            122,
             124
           ]
         },
         {
           "week": 1793491200,
-          "total": 933,
+          "total": 934,
           "days": [
             139,
-            133,
+            134,
             126,
             124,
             129,
@@ -7882,12 +7922,12 @@
         },
         {
           "week": 1796515200,
-          "total": 311,
+          "total": 447,
           "days": [
             140,
-            151,
-            20,
-            0,
+            149,
+            134,
+            24,
             0,
             0,
             0
@@ -7895,15 +7935,15 @@
         }
       ],
       "repoId": 658928958,
-      "stars": 189574,
-      "forks": 19469,
+      "stars": 189701,
+      "forks": 19490,
       "language": "Go",
       "license": "MIT",
       "archived": false,
       "url": "https://github.com/ollama/ollama",
       "website": "https://ollama.com",
-      "collectedAt": "2026-12-08T10:59:41.856Z",
-      "historyCollectedAt": "2026-12-08T10:59:42.087Z"
+      "collectedAt": "2026-12-09T11:38:26.776Z",
+      "historyCollectedAt": "2026-12-09T11:38:27.033Z"
     },
     "llama-cpp": {
       "repo": "ggml-org/llama.cpp",
@@ -8332,6 +8372,11 @@
           "date": "2026-12-08",
           "observedAt": "2026-12-08T10:59:42.659Z",
           "stars": 138147
+        },
+        {
+          "date": "2026-12-09",
+          "observedAt": "2026-12-09T11:38:27.608Z",
+          "stars": 138416
         }
       ],
       "history": [
@@ -8493,10 +8538,10 @@
         },
         {
           "week": 1778976000,
-          "total": 2038,
+          "total": 2037,
           "days": [
             194,
-            493,
+            492,
             322,
             418,
             230,
@@ -8584,10 +8629,10 @@
         },
         {
           "week": 1783209600,
-          "total": 848,
+          "total": 849,
           "days": [
             110,
-            129,
+            130,
             130,
             122,
             105,
@@ -8623,7 +8668,7 @@
         },
         {
           "week": 1785024000,
-          "total": 809,
+          "total": 808,
           "days": [
             117,
             125,
@@ -8631,7 +8676,7 @@
             126,
             125,
             91,
-            110
+            109
           ]
         },
         {
@@ -8675,12 +8720,12 @@
         },
         {
           "week": 1787443200,
-          "total": 1122,
+          "total": 1123,
           "days": [
             142,
             169,
             176,
-            159,
+            160,
             176,
             150,
             150
@@ -8727,13 +8772,13 @@
         },
         {
           "week": 1789862400,
-          "total": 792,
+          "total": 794,
           "days": [
-            124,
+            125,
             136,
             133,
             118,
-            88,
+            89,
             86,
             107
           ]
@@ -8753,20 +8798,20 @@
         },
         {
           "week": 1791072000,
-          "total": 800,
+          "total": 799,
           "days": [
             86,
             113,
             125,
             119,
-            116,
+            115,
             123,
             118
           ]
         },
         {
           "week": 1791676800,
-          "total": 831,
+          "total": 830,
           "days": [
             118,
             106,
@@ -8774,7 +8819,7 @@
             111,
             133,
             122,
-            107
+            106
           ]
         },
         {
@@ -8792,10 +8837,10 @@
         },
         {
           "week": 1792886400,
-          "total": 825,
+          "total": 824,
           "days": [
             125,
-            119,
+            118,
             113,
             129,
             116,
@@ -8831,11 +8876,11 @@
         },
         {
           "week": 1794700800,
-          "total": 846,
+          "total": 845,
           "days": [
             132,
             117,
-            150,
+            149,
             110,
             110,
             103,
@@ -8844,22 +8889,22 @@
         },
         {
           "week": 1795305600,
-          "total": 832,
+          "total": 830,
           "days": [
             148,
             120,
             88,
             117,
             132,
-            117,
-            110
+            116,
+            109
           ]
         },
         {
           "week": 1795910400,
-          "total": 1281,
+          "total": 1280,
           "days": [
-            155,
+            154,
             182,
             136,
             108,
@@ -8870,12 +8915,12 @@
         },
         {
           "week": 1796515200,
-          "total": 442,
+          "total": 718,
           "days": [
             226,
             185,
-            31,
-            0,
+            268,
+            39,
             0,
             0,
             0
@@ -8883,15 +8928,15 @@
         }
       ],
       "repoId": 612354784,
-      "stars": 138147,
-      "forks": 26829,
+      "stars": 138416,
+      "forks": 26899,
       "language": "C++",
       "license": "MIT",
       "archived": false,
       "url": "https://github.com/ggml-org/llama.cpp",
       "website": "https://llama.app",
-      "collectedAt": "2026-12-08T10:59:42.659Z",
-      "historyCollectedAt": "2026-12-08T10:59:42.850Z"
+      "collectedAt": "2026-12-09T11:38:27.608Z",
+      "historyCollectedAt": "2026-12-09T11:38:27.835Z"
     },
     "vllm": {
       "repo": "vllm-project/vllm",
@@ -9320,6 +9365,11 @@
           "date": "2026-12-08",
           "observedAt": "2026-12-08T10:59:43.337Z",
           "stars": 98461
+        },
+        {
+          "date": "2026-12-09",
+          "observedAt": "2026-12-09T11:38:28.340Z",
+          "stars": 98549
         }
       ],
       "history": [
@@ -9481,10 +9531,10 @@
         },
         {
           "week": 1778976000,
-          "total": 631,
+          "total": 630,
           "days": [
             97,
-            107,
+            106,
             104,
             96,
             81,
@@ -9507,9 +9557,9 @@
         },
         {
           "week": 1780185600,
-          "total": 672,
+          "total": 671,
           "days": [
-            77,
+            76,
             126,
             141,
             111,
@@ -9520,14 +9570,14 @@
         },
         {
           "week": 1780790400,
-          "total": 729,
+          "total": 728,
           "days": [
             101,
             97,
             90,
             121,
             149,
-            96,
+            95,
             75
           ]
         },
@@ -9546,12 +9596,12 @@
         },
         {
           "week": 1782000000,
-          "total": 1183,
+          "total": 1182,
           "days": [
             74,
             95,
             83,
-            456,
+            455,
             225,
             142,
             108
@@ -9767,14 +9817,14 @@
         },
         {
           "week": 1792281600,
-          "total": 1409,
+          "total": 1407,
           "days": [
             82,
             90,
-            390,
+            389,
             456,
             183,
-            82,
+            81,
             126
           ]
         },
@@ -9832,7 +9882,7 @@
         },
         {
           "week": 1795305600,
-          "total": 495,
+          "total": 494,
           "days": [
             60,
             76,
@@ -9840,14 +9890,14 @@
             74,
             79,
             63,
-            68
+            67
           ]
         },
         {
           "week": 1795910400,
-          "total": 521,
+          "total": 520,
           "days": [
-            69,
+            68,
             78,
             81,
             85,
@@ -9858,12 +9908,12 @@
         },
         {
           "week": 1796515200,
-          "total": 184,
+          "total": 281,
           "days": [
             81,
             95,
-            8,
-            0,
+            90,
+            15,
             0,
             0,
             0
@@ -9871,18 +9921,68 @@
         }
       ],
       "repoId": 599547518,
-      "stars": 98461,
-      "forks": 25878,
+      "stars": 98549,
+      "forks": 25944,
       "language": "Python",
       "license": "Apache-2.0",
       "archived": false,
       "url": "https://github.com/vllm-project/vllm",
       "website": "https://vllm.ai",
-      "collectedAt": "2026-12-08T10:59:43.337Z",
-      "historyCollectedAt": "2026-12-08T10:59:43.579Z"
+      "collectedAt": "2026-12-09T11:38:28.340Z",
+      "historyCollectedAt": "2026-12-09T11:38:28.533Z"
     }
   },
   "news": [
+    {
+      "id": "github-release-474881137",
+      "projectSlug": "n8n",
+      "title": "n8n@3.5.5",
+      "summary": "3.5.5 (2026-12-09) Bug Fixes editor: Collapse resolved rules in the migration report by default (46704) (b8b1d2b) editor: Leave hidden archived workflows out of migration rule quick filter counts (46554) (315e9bc) editor: Show resolved rule…",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.5",
+      "publishedAt": "2026-12-09T08:33:42Z",
+      "kind": "release",
+      "tag": "n8n@3.5.5"
+    },
+    {
+      "id": "github-release-474571381",
+      "projectSlug": "codex",
+      "title": "0.175.0",
+      "summary": "New Features - Run Cloud tasks from scripts with codex exec --cloud, resume existing Cloud threads, and stream results as JSON. (65586) - /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdir…",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "publishedAt": "2026-12-09T01:53:45Z",
+      "kind": "release",
+      "tag": "rust-v0.175.0"
+    },
+    {
+      "id": "github-release-474421138",
+      "projectSlug": "langgraph",
+      "title": "langgraph==1.3.0",
+      "summary": "Changes since 1.2.25 release(langgraph): 1.3.0 (9994) perf(langgraph): optimize StreamMessagesHandler output, subgraph, and v2 streaming paths (10072) perf(langgraph): scan only new input messages in streammode=messages (10070) chore(deps-d…",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0",
+      "publishedAt": "2026-12-08T22:33:18Z",
+      "kind": "release",
+      "tag": "1.3.0"
+    },
+    {
+      "id": "github-release-473882149",
+      "projectSlug": "openhands",
+      "title": "v1.51.0",
+      "summary": "1.51.0 (2026-12-08) What's Changed Features feat(projects): turn a conversation into a project by @enyst in https://github.com/OpenHands/OpenHands/pull/20407 feat(projects): start a new project from an existing conversation by @enyst in htt…",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0",
+      "publishedAt": "2026-12-08T14:47:47Z",
+      "kind": "release",
+      "tag": "v1.51.0"
+    },
+    {
+      "id": "github-release-473604175",
+      "projectSlug": "vllm",
+      "title": "v0.35.0",
+      "summary": "v0.35.0 Highlights This release features 1709 commits from 571 contributors (193 new)! New models: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark d…",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "publishedAt": "2026-12-08T11:07:57Z",
+      "kind": "release",
+      "tag": "v0.35.0"
+    },
     {
       "id": "github-release-472456512",
       "projectSlug": "langgraph",
@@ -11836,6 +11936,96 @@
   ],
   "papers": [
     {
+      "id": "2612.13684",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "authors": "Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu, Luoyuan Zhang, Junjie Ma, Yingda Shen, Yuxiang Wang, Zhizheng Wu",
+      "publishedAt": "2026-12-08T18:56:50.000Z",
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynch…",
+      "category": "agents",
+      "kind": "research",
+      "url": "https://arxiv.org/abs/2612.13684",
+      "projectSlugs": [],
+      "reason": "arXiv의 cs.AI 분야에서 agent 키워드로 검색한 최신 논문입니다. 설명은 원문 초록의 일부입니다.",
+      "relatedPaperIds": [],
+      "evidenceUrl": "https://arxiv.org/abs/2612.13684",
+      "relationLabel": "arXiv 검색 결과"
+    },
+    {
+      "id": "2612.13678",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "authors": "Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser",
+      "publishedAt": "2026-12-08T18:55:21.000Z",
+      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author a…",
+      "category": "agents",
+      "kind": "research",
+      "url": "https://arxiv.org/abs/2612.13678",
+      "projectSlugs": [],
+      "reason": "arXiv의 cs.AI 분야에서 agent 키워드로 검색한 최신 논문입니다. 설명은 원문 초록의 일부입니다.",
+      "relatedPaperIds": [],
+      "evidenceUrl": "https://arxiv.org/abs/2612.13678",
+      "relationLabel": "arXiv 검색 결과"
+    },
+    {
+      "id": "2612.13675",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "authors": "Yaoyin Zhang, Chongjun Tu, Zhibo Wang, Wei Cheng, Shuang Li, Difan Zou, Gang Yu",
+      "publishedAt": "2026-12-08T18:54:25.000Z",
+      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-…",
+      "category": "agents",
+      "kind": "research",
+      "url": "https://arxiv.org/abs/2612.13675",
+      "projectSlugs": [],
+      "reason": "arXiv의 cs.AI 분야에서 agent 키워드로 검색한 최신 논문입니다. 설명은 원문 초록의 일부입니다.",
+      "relatedPaperIds": [],
+      "evidenceUrl": "https://arxiv.org/abs/2612.13675",
+      "relationLabel": "arXiv 검색 결과"
+    },
+    {
+      "id": "2612.13673",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "authors": "Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis",
+      "publishedAt": "2026-12-08T18:53:15.000Z",
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person…",
+      "category": "agents",
+      "kind": "research",
+      "url": "https://arxiv.org/abs/2612.13673",
+      "projectSlugs": [],
+      "reason": "arXiv의 cs.AI 분야에서 agent 키워드로 검색한 최신 논문입니다. 설명은 원문 초록의 일부입니다.",
+      "relatedPaperIds": [],
+      "evidenceUrl": "https://arxiv.org/abs/2612.13673",
+      "relationLabel": "arXiv 검색 결과"
+    },
+    {
+      "id": "2612.13633",
+      "title": "Safe Deployment-Time Learning from Untrusted Users",
+      "authors": "Derda Kaymak, Bing Liu",
+      "publishedAt": "2026-12-08T18:23:03.000Z",
+      "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (L…",
+      "category": "agents",
+      "kind": "research",
+      "url": "https://arxiv.org/abs/2612.13633",
+      "projectSlugs": [],
+      "reason": "arXiv의 cs.AI 분야에서 agent 키워드로 검색한 최신 논문입니다. 설명은 원문 초록의 일부입니다.",
+      "relatedPaperIds": [],
+      "evidenceUrl": "https://arxiv.org/abs/2612.13633",
+      "relationLabel": "arXiv 검색 결과"
+    },
+    {
+      "id": "2612.13587",
+      "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+      "authors": "Ziru Chen, Ramya Sree Boppana, Linfeng Song, Mehran Khodabandeh, Nanyun Peng, Huan Sun, Florian Luisier, Honglong Cai",
+      "publishedAt": "2026-12-08T17:45:43.000Z",
+      "summary": "Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories. This assumption breaks down for many real-w…",
+      "category": "agents",
+      "kind": "research",
+      "url": "https://arxiv.org/abs/2612.13587",
+      "projectSlugs": [],
+      "reason": "arXiv의 cs.AI 분야에서 agent 키워드로 검색한 최신 논문입니다. 설명은 원문 초록의 일부입니다.",
+      "relatedPaperIds": [],
+      "evidenceUrl": "https://arxiv.org/abs/2612.13587",
+      "relationLabel": "arXiv 검색 결과"
+    },
+    {
       "id": "2612.11687",
       "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
       "authors": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh",
@@ -12193,96 +12383,6 @@
       "reason": "arXiv의 cs.AI 분야에서 agent 키워드로 검색한 최신 논문입니다. 설명은 원문 초록의 일부입니다.",
       "relatedPaperIds": [],
       "evidenceUrl": "https://arxiv.org/abs/2612.02409",
-      "relationLabel": "arXiv 검색 결과"
-    },
-    {
-      "id": "2611.41901",
-      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-      "authors": "Zisu Huang, Zicong Zhang, Jingwen Xu, Rui Wang, Yifan Yang, Muzhao Tian, Xuemei Gao, Qi Dai, Bei Liu, Kai Qiu, Dongdong Chen, Xiaoqing Zheng, Chong Luo",
-      "publishedAt": "2026-11-30T18:59:23.000Z",
-      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable envi…",
-      "category": "agents",
-      "kind": "research",
-      "url": "https://arxiv.org/abs/2611.41901",
-      "projectSlugs": [],
-      "reason": "arXiv의 cs.AI 분야에서 agent 키워드로 검색한 최신 논문입니다. 설명은 원문 초록의 일부입니다.",
-      "relatedPaperIds": [],
-      "evidenceUrl": "https://arxiv.org/abs/2611.41901",
-      "relationLabel": "arXiv 검색 결과"
-    },
-    {
-      "id": "2611.41888",
-      "title": "The Emergence of Action Spaces in Reinforcement Learning",
-      "authors": "Dengzhe Hou, Fangzhou Lin, Xueying Zhan, Kazunori D Yamada",
-      "publishedAt": "2026-11-30T18:54:08.000Z",
-      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the …",
-      "category": "agents",
-      "kind": "research",
-      "url": "https://arxiv.org/abs/2611.41888",
-      "projectSlugs": [],
-      "reason": "arXiv의 cs.AI 분야에서 agent 키워드로 검색한 최신 논문입니다. 설명은 원문 초록의 일부입니다.",
-      "relatedPaperIds": [],
-      "evidenceUrl": "https://arxiv.org/abs/2611.41888",
-      "relationLabel": "arXiv 검색 결과"
-    },
-    {
-      "id": "2611.41869",
-      "title": "MExAS: Measuring Exhaustive Agentic Search",
-      "authors": "Lyuxin David Zhang, Dan Roth, Tomer Wolfson",
-      "publishedAt": "2026-11-30T18:48:23.000Z",
-      "summary": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the problem of exhaustive sear…",
-      "category": "agents",
-      "kind": "research",
-      "url": "https://arxiv.org/abs/2611.41869",
-      "projectSlugs": [],
-      "reason": "arXiv의 cs.AI 분야에서 agent 키워드로 검색한 최신 논문입니다. 설명은 원문 초록의 일부입니다.",
-      "relatedPaperIds": [],
-      "evidenceUrl": "https://arxiv.org/abs/2611.41869",
-      "relationLabel": "arXiv 검색 결과"
-    },
-    {
-      "id": "2611.41836",
-      "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
-      "authors": "Stavros Anangou, Christoph Salge",
-      "publishedAt": "2026-11-30T18:34:57.000Z",
-      "summary": "As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence elections or pricing algorithms tacitly collude…",
-      "category": "agents",
-      "kind": "research",
-      "url": "https://arxiv.org/abs/2611.41836",
-      "projectSlugs": [],
-      "reason": "arXiv의 cs.AI 분야에서 agent 키워드로 검색한 최신 논문입니다. 설명은 원문 초록의 일부입니다.",
-      "relatedPaperIds": [],
-      "evidenceUrl": "https://arxiv.org/abs/2611.41836",
-      "relationLabel": "arXiv 검색 결과"
-    },
-    {
-      "id": "2611.41820",
-      "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
-      "authors": "Ke Zhang, Pengzhen Lin, Zhouxing Shi, Maziar Raissi",
-      "publishedAt": "2026-11-30T18:27:01.000Z",
-      "summary": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and it…",
-      "category": "agents",
-      "kind": "research",
-      "url": "https://arxiv.org/abs/2611.41820",
-      "projectSlugs": [],
-      "reason": "arXiv의 cs.AI 분야에서 agent 키워드로 검색한 최신 논문입니다. 설명은 원문 초록의 일부입니다.",
-      "relatedPaperIds": [],
-      "evidenceUrl": "https://arxiv.org/abs/2611.41820",
-      "relationLabel": "arXiv 검색 결과"
-    },
-    {
-      "id": "2611.41809",
-      "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
-      "authors": "Lee Marom, Markus J. Buehler",
-      "publishedAt": "2026-11-30T18:24:26.000Z",
-      "summary": "Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing repre…",
-      "category": "agents",
-      "kind": "research",
-      "url": "https://arxiv.org/abs/2611.41809",
-      "projectSlugs": [],
-      "reason": "arXiv의 cs.AI 분야에서 agent 키워드로 검색한 최신 논문입니다. 설명은 원문 초록의 일부입니다.",
-      "relatedPaperIds": [],
-      "evidenceUrl": "https://arxiv.org/abs/2611.41809",
       "relationLabel": "arXiv 검색 결과"
     }
   ],
