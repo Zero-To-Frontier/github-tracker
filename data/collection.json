@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-15T19:38:01.491Z",
-  "attemptedAt": "2026-12-15T19:37:49.616Z",
+  "collectedAt": "2026-12-16T11:47:32.271Z",
+  "attemptedAt": "2026-12-16T11:47:20.981Z",
   "projects": {
     "langgraph": {
       "repo": "langchain-ai/langgraph",
@@ -464,6 +464,11 @@
           "date": "2026-12-15",
           "observedAt": "2026-12-15T19:37:50.123Z",
           "stars": 46356
+        },
+        {
+          "date": "2026-12-16",
+          "observedAt": "2026-12-16T11:47:21.386Z",
+          "stars": 46389
         }
       ],
       "history": [
@@ -898,7 +903,7 @@
         },
         {
           "week": 1791676800,
-          "total": 419,
+          "total": 418,
           "days": [
             69,
             70,
@@ -906,7 +911,7 @@
             61,
             52,
             50,
-            47
+            46
           ]
         },
         {
@@ -924,12 +929,12 @@
         },
         {
           "week": 1792886400,
-          "total": 422,
+          "total": 421,
           "days": [
             56,
             65,
             71,
-            50,
+            49,
             68,
             63,
             49
@@ -937,14 +942,14 @@
         },
         {
           "week": 1793491200,
-          "total": 415,
+          "total": 414,
           "days": [
             61,
             64,
             70,
             57,
             66,
-            56,
+            55,
             41
           ]
         },
@@ -976,7 +981,7 @@
         },
         {
           "week": 1795305600,
-          "total": 340,
+          "total": 339,
           "days": [
             50,
             50,
@@ -984,7 +989,7 @@
             54,
             67,
             29,
-            39
+            38
           ]
         },
         {
@@ -1015,12 +1020,12 @@
         },
         {
           "week": 1797120000,
-          "total": 122,
+          "total": 159,
           "days": [
             48,
             47,
-            27,
-            0,
+            56,
+            8,
             0,
             0,
             0
@@ -1028,15 +1033,15 @@
         }
       ],
       "repoId": 676672661,
-      "stars": 46356,
-      "forks": 8063,
+      "stars": 46389,
+      "forks": 8070,
       "language": "Python",
       "license": "MIT",
       "archived": false,
       "url": "https://github.com/langchain-ai/langgraph",
       "website": "https://docs.langchain.com/oss/python/langgraph/",
-      "collectedAt": "2026-12-15T19:37:50.123Z",
-      "historyCollectedAt": "2026-12-15T19:37:50.388Z"
+      "collectedAt": "2026-12-16T11:47:21.386Z",
+      "historyCollectedAt": "2026-12-16T11:47:21.623Z"
     },
     "dify": {
       "repo": "langgenius/dify",
@@ -1500,6 +1505,11 @@
           "date": "2026-12-15",
           "observedAt": "2026-12-15T19:37:51.069Z",
           "stars": 163118
+        },
+        {
+          "date": "2026-12-16",
+          "observedAt": "2026-12-16T11:47:22.190Z",
+          "stars": 163147
         }
       ],
       "history": [
@@ -1817,11 +1827,11 @@
         },
         {
           "week": 1786233600,
-          "total": 788,
+          "total": 787,
           "days": [
             101,
             125,
-            123,
+            122,
             124,
             129,
             81,
@@ -1895,10 +1905,10 @@
         },
         {
           "week": 1789862400,
-          "total": 806,
+          "total": 805,
           "days": [
             166,
-            140,
+            139,
             116,
             118,
             113,
@@ -1934,7 +1944,7 @@
         },
         {
           "week": 1791676800,
-          "total": 731,
+          "total": 730,
           "days": [
             105,
             133,
@@ -1942,14 +1952,14 @@
             117,
             105,
             83,
-            81
+            80
           ]
         },
         {
           "week": 1792281600,
-          "total": 804,
+          "total": 803,
           "days": [
-            112,
+            111,
             144,
             129,
             119,
@@ -1973,14 +1983,14 @@
         },
         {
           "week": 1793491200,
-          "total": 636,
+          "total": 635,
           "days": [
             91,
             117,
             89,
             93,
             92,
-            83,
+            82,
             71
           ]
         },
@@ -1999,14 +2009,14 @@
         },
         {
           "week": 1794700800,
-          "total": 553,
+          "total": 552,
           "days": [
             79,
             94,
             90,
             87,
             84,
-            61,
+            60,
             58
           ]
         },
@@ -2038,7 +2048,7 @@
         },
         {
           "week": 1796515200,
-          "total": 555,
+          "total": 554,
           "days": [
             73,
             73,
@@ -2046,17 +2056,17 @@
             83,
             85,
             71,
-            79
+            78
           ]
         },
         {
           "week": 1797120000,
-          "total": 212,
+          "total": 260,
           "days": [
             83,
             92,
-            37,
-            0,
+            73,
+            12,
             0,
             0,
             0
@@ -2064,15 +2074,15 @@
         }
       ],
       "repoId": 626805178,
-      "stars": 163118,
-      "forks": 25842,
+      "stars": 163147,
+      "forks": 25854,
       "language": "Python",
       "license": "NOASSERTION",
       "archived": false,
       "url": "https://github.com/langgenius/dify",
       "website": "https://dify.ai",
-      "collectedAt": "2026-12-15T19:37:51.069Z",
-      "historyCollectedAt": "2026-12-15T19:37:51.346Z"
+      "collectedAt": "2026-12-16T11:47:22.190Z",
+      "historyCollectedAt": "2026-12-16T11:47:22.427Z"
     },
     "n8n": {
       "repo": "n8n-io/n8n",
@@ -2536,6 +2546,11 @@
           "date": "2026-12-15",
           "observedAt": "2026-12-15T19:37:51.913Z",
           "stars": 214255
+        },
+        {
+          "date": "2026-12-16",
+          "observedAt": "2026-12-16T11:47:22.975Z",
+          "stars": 214309
         }
       ],
       "history": [
@@ -2710,13 +2725,13 @@
         },
         {
           "week": 1779580800,
-          "total": 1105,
+          "total": 1104,
           "days": [
             151,
             165,
             172,
             196,
-            143,
+            142,
             152,
             126
           ]
@@ -2762,7 +2777,7 @@
         },
         {
           "week": 1782000000,
-          "total": 1001,
+          "total": 1000,
           "days": [
             164,
             158,
@@ -2770,7 +2785,7 @@
             150,
             139,
             130,
-            104
+            103
           ]
         },
         {
@@ -2840,13 +2855,13 @@
         },
         {
           "week": 1785628800,
-          "total": 959,
+          "total": 958,
           "days": [
             126,
             146,
             149,
             137,
-            157,
+            156,
             131,
             113
           ]
@@ -2931,11 +2946,11 @@
         },
         {
           "week": 1789862400,
-          "total": 741,
+          "total": 740,
           "days": [
             111,
             153,
-            108,
+            107,
             94,
             85,
             112,
@@ -2957,11 +2972,11 @@
         },
         {
           "week": 1791072000,
-          "total": 687,
+          "total": 686,
           "days": [
             89,
             70,
-            86,
+            85,
             90,
             130,
             123,
@@ -2970,24 +2985,24 @@
         },
         {
           "week": 1791676800,
-          "total": 1036,
+          "total": 1035,
           "days": [
             126,
             144,
             139,
             139,
             187,
-            178,
+            177,
             123
           ]
         },
         {
           "week": 1792281600,
-          "total": 806,
+          "total": 807,
           "days": [
             127,
             141,
-            111,
+            112,
             114,
             106,
             107,
@@ -3074,10 +3089,10 @@
         },
         {
           "week": 1796515200,
-          "total": 974,
+          "total": 973,
           "days": [
             141,
-            123,
+            122,
             155,
             133,
             206,
@@ -3087,12 +3102,12 @@
         },
         {
           "week": 1797120000,
-          "total": 320,
+          "total": 388,
           "days": [
             110,
             132,
-            78,
-            0,
+            121,
+            25,
             0,
             0,
             0
@@ -3100,15 +3115,15 @@
         }
       ],
       "repoId": 193215554,
-      "stars": 214255,
-      "forks": 61871,
+      "stars": 214309,
+      "forks": 61880,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "archived": false,
       "url": "https://github.com/n8n-io/n8n",
       "website": "https://n8n.io",
-      "collectedAt": "2026-12-15T19:37:51.913Z",
-      "historyCollectedAt": "2026-12-15T19:37:52.122Z"
+      "collectedAt": "2026-12-16T11:47:22.975Z",
+      "historyCollectedAt": "2026-12-16T11:47:23.193Z"
     },
     "codex": {
       "repo": "openai/codex",
@@ -3572,6 +3587,11 @@
           "date": "2026-12-15",
           "observedAt": "2026-12-15T19:37:52.717Z",
           "stars": 138650
+        },
+        {
+          "date": "2026-12-16",
+          "observedAt": "2026-12-16T11:47:23.767Z",
+          "stars": 138757
         }
       ],
       "history": [
@@ -3746,9 +3766,9 @@
         },
         {
           "week": 1779580800,
-          "total": 2194,
+          "total": 2193,
           "days": [
-            380,
+            379,
             347,
             398,
             334,
@@ -3759,9 +3779,9 @@
         },
         {
           "week": 1780185600,
-          "total": 2033,
+          "total": 2032,
           "days": [
-            266,
+            265,
             332,
             344,
             326,
@@ -3798,10 +3818,10 @@
         },
         {
           "week": 1782000000,
-          "total": 1771,
+          "total": 1770,
           "days": [
             226,
-            282,
+            281,
             361,
             285,
             295,
@@ -3876,28 +3896,28 @@
         },
         {
           "week": 1785628800,
-          "total": 1644,
+          "total": 1645,
           "days": [
             241,
             288,
             273,
             253,
             263,
-            184,
+            185,
             142
           ]
         },
         {
           "week": 1786233600,
-          "total": 1403,
+          "total": 1401,
           "days": [
             190,
             208,
             207,
-            215,
+            214,
             236,
             185,
-            162
+            161
           ]
         },
         {
@@ -3915,14 +3935,14 @@
         },
         {
           "week": 1787443200,
-          "total": 5829,
+          "total": 5827,
           "days": [
             2046,
             1340,
             906,
-            541,
+            540,
             403,
-            336,
+            335,
             257
           ]
         },
@@ -3954,23 +3974,23 @@
         },
         {
           "week": 1789257600,
-          "total": 1725,
+          "total": 1726,
           "days": [
             242,
             284,
             275,
             310,
             225,
-            203,
+            204,
             186
           ]
         },
         {
           "week": 1789862400,
-          "total": 1345,
+          "total": 1344,
           "days": [
             236,
-            240,
+            239,
             243,
             187,
             131,
@@ -3980,10 +4000,10 @@
         },
         {
           "week": 1790467200,
-          "total": 1227,
+          "total": 1226,
           "days": [
             193,
-            199,
+            198,
             275,
             181,
             122,
@@ -3998,8 +4018,8 @@
             112,
             115,
             135,
-            201,
-            199,
+            202,
+            198,
             195,
             146
           ]
@@ -4071,12 +4091,12 @@
         },
         {
           "week": 1794700800,
-          "total": 871,
+          "total": 870,
           "days": [
             143,
             150,
             153,
-            121,
+            120,
             124,
             94,
             86
@@ -4084,13 +4104,13 @@
         },
         {
           "week": 1795305600,
-          "total": 796,
+          "total": 795,
           "days": [
             107,
             122,
             112,
             136,
-            119,
+            118,
             105,
             95
           ]
@@ -4123,12 +4143,12 @@
         },
         {
           "week": 1797120000,
-          "total": 555,
+          "total": 675,
           "days": [
             243,
             205,
-            107,
-            0,
+            199,
+            28,
             0,
             0,
             0
@@ -4136,14 +4156,14 @@
         }
       ],
       "repoId": 965415649,
-      "stars": 138650,
-      "forks": 21946,
+      "stars": 138757,
+      "forks": 21962,
       "language": "Rust",
       "license": "Apache-2.0",
       "archived": false,
       "url": "https://github.com/openai/codex",
-      "collectedAt": "2026-12-15T19:37:52.717Z",
-      "historyCollectedAt": "2026-12-15T19:37:52.955Z"
+      "collectedAt": "2026-12-16T11:47:23.767Z",
+      "historyCollectedAt": "2026-12-16T11:47:24.012Z"
     },
     "openhands": {
       "repo": "OpenHands/OpenHands",
@@ -4607,6 +4627,11 @@
           "date": "2026-12-15",
           "observedAt": "2026-12-15T19:37:53.621Z",
           "stars": 95604
+        },
+        {
+          "date": "2026-12-16",
+          "observedAt": "2026-12-16T11:47:24.637Z",
+          "stars": 95664
         }
       ],
       "history": [
@@ -4937,13 +4962,13 @@
         },
         {
           "week": 1786838400,
-          "total": 700,
+          "total": 699,
           "days": [
             102,
             114,
             89,
             94,
-            133,
+            132,
             97,
             71
           ]
@@ -5054,9 +5079,9 @@
         },
         {
           "week": 1792281600,
-          "total": 679,
+          "total": 678,
           "days": [
-            79,
+            78,
             106,
             113,
             100,
@@ -5106,12 +5131,12 @@
         },
         {
           "week": 1794700800,
-          "total": 551,
+          "total": 550,
           "days": [
             70,
             78,
             99,
-            90,
+            89,
             80,
             66,
             68
@@ -5158,12 +5183,12 @@
         },
         {
           "week": 1797120000,
-          "total": 175,
+          "total": 240,
           "days": [
             70,
             75,
-            30,
-            0,
+            81,
+            14,
             0,
             0,
             0
@@ -5171,15 +5196,15 @@
         }
       ],
       "repoId": 771302083,
-      "stars": 95604,
-      "forks": 12845,
+      "stars": 95664,
+      "forks": 12850,
       "language": "TypeScript",
       "license": "MIT",
       "archived": false,
       "url": "https://github.com/OpenHands/OpenHands",
       "website": "https://openhands.dev",
-      "collectedAt": "2026-12-15T19:37:53.621Z",
-      "historyCollectedAt": "2026-12-15T19:37:53.900Z"
+      "collectedAt": "2026-12-16T11:47:24.637Z",
+      "historyCollectedAt": "2026-12-16T11:47:25.090Z"
     },
     "ragflow": {
       "repo": "infiniflow/ragflow",
@@ -5643,6 +5668,11 @@
           "date": "2026-12-15",
           "observedAt": "2026-12-15T19:37:54.525Z",
           "stars": 95564
+        },
+        {
+          "date": "2026-12-16",
+          "observedAt": "2026-12-16T11:47:25.622Z",
+          "stars": 95593
         }
       ],
       "history": [
@@ -5960,14 +5990,14 @@
         },
         {
           "week": 1786233600,
-          "total": 1499,
+          "total": 1498,
           "days": [
             56,
             70,
             105,
             369,
             468,
-            325,
+            324,
             106
           ]
         },
@@ -6168,13 +6198,13 @@
         },
         {
           "week": 1795910400,
-          "total": 370,
+          "total": 371,
           "days": [
             47,
             66,
             62,
             56,
-            70,
+            71,
             34,
             35
           ]
@@ -6194,12 +6224,12 @@
         },
         {
           "week": 1797120000,
-          "total": 97,
+          "total": 135,
           "days": [
             49,
             29,
-            19,
-            0,
+            48,
+            9,
             0,
             0,
             0
@@ -6207,15 +6237,15 @@
         }
       ],
       "repoId": 730534580,
-      "stars": 95564,
-      "forks": 11615,
+      "stars": 95593,
+      "forks": 11622,
       "language": "Go",
       "license": "Apache-2.0",
       "archived": false,
       "url": "https://github.com/infiniflow/ragflow",
       "website": "https://ragflow.io",
-      "collectedAt": "2026-12-15T19:37:54.525Z",
-      "historyCollectedAt": "2026-12-15T19:37:54.783Z"
+      "collectedAt": "2026-12-16T11:47:25.622Z",
+      "historyCollectedAt": "2026-12-16T11:47:25.817Z"
     },
     "mem0": {
       "repo": "mem0ai/mem0",
@@ -6679,6 +6709,11 @@
           "date": "2026-12-15",
           "observedAt": "2026-12-15T19:37:55.391Z",
           "stars": 70530
+        },
+        {
+          "date": "2026-12-16",
+          "observedAt": "2026-12-16T11:47:26.379Z",
+          "stars": 70574
         }
       ],
       "history": [
@@ -7204,10 +7239,10 @@
         },
         {
           "week": 1795910400,
-          "total": 538,
+          "total": 537,
           "days": [
             50,
-            177,
+            176,
             96,
             69,
             62,
@@ -7230,12 +7265,12 @@
         },
         {
           "week": 1797120000,
-          "total": 124,
+          "total": 170,
           "days": [
             42,
             59,
-            23,
-            0,
+            57,
+            12,
             0,
             0,
             0
@@ -7243,15 +7278,15 @@
         }
       ],
       "repoId": 656099147,
-      "stars": 70530,
-      "forks": 8436,
+      "stars": 70574,
+      "forks": 8445,
       "language": "Python",
       "license": "Apache-2.0",
       "archived": false,
       "url": "https://github.com/mem0ai/mem0",
       "website": "https://mem0.ai",
-      "collectedAt": "2026-12-15T19:37:55.391Z",
-      "historyCollectedAt": "2026-12-15T19:37:55.682Z"
+      "collectedAt": "2026-12-16T11:47:26.379Z",
+      "historyCollectedAt": "2026-12-16T11:47:26.632Z"
     },
     "ollama": {
       "repo": "ollama/ollama",
@@ -7715,6 +7750,11 @@
           "date": "2026-12-15",
           "observedAt": "2026-12-15T19:37:56.247Z",
           "stars": 190270
+        },
+        {
+          "date": "2026-12-16",
+          "observedAt": "2026-12-16T11:47:27.216Z",
+          "stars": 190348
         }
       ],
       "history": [
@@ -8045,12 +8085,12 @@
         },
         {
           "week": 1786838400,
-          "total": 692,
+          "total": 690,
           "days": [
             131,
-            111,
+            110,
             97,
-            94,
+            93,
             93,
             80,
             86
@@ -8162,14 +8202,14 @@
         },
         {
           "week": 1792281600,
-          "total": 1045,
+          "total": 1043,
           "days": [
-            123,
+            122,
             138,
             178,
             150,
             169,
-            153,
+            152,
             134
           ]
         },
@@ -8253,10 +8293,10 @@
         },
         {
           "week": 1796515200,
-          "total": 909,
+          "total": 908,
           "days": [
             128,
-            135,
+            134,
             131,
             134,
             130,
@@ -8266,12 +8306,12 @@
         },
         {
           "week": 1797120000,
-          "total": 339,
+          "total": 430,
           "days": [
             134,
             127,
-            78,
-            0,
+            152,
+            17,
             0,
             0,
             0
@@ -8279,15 +8319,15 @@
         }
       ],
       "repoId": 658928958,
-      "stars": 190270,
-      "forks": 19628,
+      "stars": 190348,
+      "forks": 19643,
       "language": "Go",
       "license": "MIT",
       "archived": false,
       "url": "https://github.com/ollama/ollama",
       "website": "https://ollama.com",
-      "collectedAt": "2026-12-15T19:37:56.247Z",
-      "historyCollectedAt": "2026-12-15T19:37:56.469Z"
+      "collectedAt": "2026-12-16T11:47:27.216Z",
+      "historyCollectedAt": "2026-12-16T11:47:27.416Z"
     },
     "llama-cpp": {
       "repo": "ggml-org/llama.cpp",
@@ -8751,6 +8791,11 @@
           "date": "2026-12-15",
           "observedAt": "2026-12-15T19:37:56.966Z",
           "stars": 139289
+        },
+        {
+          "date": "2026-12-16",
+          "observedAt": "2026-12-16T11:47:27.908Z",
+          "stars": 139373
         }
       ],
       "history": [
@@ -9250,15 +9295,15 @@
         },
         {
           "week": 1794700800,
-          "total": 838,
+          "total": 835,
           "days": [
             130,
             117,
             149,
             110,
-            109,
+            107,
             102,
-            121
+            120
           ]
         },
         {
@@ -9276,7 +9321,7 @@
         },
         {
           "week": 1795910400,
-          "total": 1173,
+          "total": 1174,
           "days": [
             132,
             151,
@@ -9284,30 +9329,30 @@
             94,
             129,
             153,
-            397
+            398
           ]
         },
         {
           "week": 1796515200,
-          "total": 1461,
+          "total": 1459,
           "days": [
             211,
             171,
             266,
-            221,
+            220,
             223,
-            182,
+            181,
             187
           ]
         },
         {
           "week": 1797120000,
-          "total": 357,
+          "total": 446,
           "days": [
             153,
             138,
-            66,
-            0,
+            135,
+            20,
             0,
             0,
             0
@@ -9315,15 +9360,15 @@
         }
       ],
       "repoId": 612354784,
-      "stars": 139289,
-      "forks": 27248,
+      "stars": 139373,
+      "forks": 27272,
       "language": "C++",
       "license": "MIT",
       "archived": false,
       "url": "https://github.com/ggml-org/llama.cpp",
       "website": "https://llama.app",
-      "collectedAt": "2026-12-15T19:37:56.966Z",
-      "historyCollectedAt": "2026-12-15T19:37:57.199Z"
+      "collectedAt": "2026-12-16T11:47:27.908Z",
+      "historyCollectedAt": "2026-12-16T11:47:28.109Z"
     },
     "vllm": {
       "repo": "vllm-project/vllm",
@@ -9787,6 +9832,11 @@
           "date": "2026-12-15",
           "observedAt": "2026-12-15T19:37:57.742Z",
           "stars": 98889
+        },
+        {
+          "date": "2026-12-16",
+          "observedAt": "2026-12-16T11:47:28.653Z",
+          "stars": 98936
         }
       ],
       "history": [
@@ -9961,10 +10011,10 @@
         },
         {
           "week": 1779580800,
-          "total": 667,
+          "total": 666,
           "days": [
             95,
-            106,
+            105,
             109,
             104,
             111,
@@ -10312,10 +10362,10 @@
         },
         {
           "week": 1795910400,
-          "total": 498,
+          "total": 497,
           "days": [
             65,
-            78,
+            77,
             81,
             81,
             77,
@@ -10325,25 +10375,25 @@
         },
         {
           "week": 1796515200,
-          "total": 513,
+          "total": 512,
           "days": [
             69,
-            86,
-            83,
+            87,
+            82,
             59,
             66,
-            68,
+            67,
             82
           ]
         },
         {
           "week": 1797120000,
-          "total": 193,
+          "total": 244,
           "days": [
             84,
             66,
-            43,
-            0,
+            84,
+            10,
             0,
             0,
             0
@@ -10351,18 +10401,48 @@
         }
       ],
       "repoId": 599547518,
-      "stars": 98889,
-      "forks": 26276,
+      "stars": 98936,
+      "forks": 26312,
       "language": "Python",
       "license": "Apache-2.0",
       "archived": false,
       "url": "https://github.com/vllm-project/vllm",
       "website": "https://vllm.ai",
-      "collectedAt": "2026-12-15T19:37:57.742Z",
-      "historyCollectedAt": "2026-12-15T19:37:57.956Z"
+      "collectedAt": "2026-12-16T11:47:28.653Z",
+      "historyCollectedAt": "2026-12-16T11:47:28.884Z"
     }
   },
   "news": [
+    {
+      "id": "github-release-484646573",
+      "projectSlug": "llama-cpp",
+      "title": "v1.2.0",
+      "summary": "Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with in-graph expert lookup, pipelined direct I/O a…",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+      "publishedAt": "2026-12-16T10:52:54Z",
+      "kind": "release",
+      "tag": "v1.2.0"
+    },
+    {
+      "id": "github-release-484488265",
+      "projectSlug": "n8n",
+      "title": "n8n@3.6.5",
+      "summary": "3.6.5 (2026-12-16) Bug Fixes editor: Keep inline text edit text in place when editing starts (47626) (3962fb5)",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.5",
+      "publishedAt": "2026-12-16T08:43:07Z",
+      "kind": "release",
+      "tag": "n8n@3.6.5"
+    },
+    {
+      "id": "github-release-483942721",
+      "projectSlug": "codex",
+      "title": "0.178.0",
+      "summary": "New Features - New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your saved default. (67276, 67370, 67380) - In supported chats, run…",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "publishedAt": "2026-12-15T22:13:51Z",
+      "kind": "release",
+      "tag": "rust-v0.178.0"
+    },
     {
       "id": "github-release-483655910",
       "projectSlug": "langgraph",
@@ -12959,6 +13039,8 @@
   "run": {
     "successful": 10,
     "total": 10,
-    "errors": []
+    "errors": [
+      "arXiv: arXiv 요청 실패 (HTTP 429)."
+    ]
   }
 }
